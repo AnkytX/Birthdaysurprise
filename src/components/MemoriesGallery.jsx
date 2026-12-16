@@ -13,7 +13,7 @@ const STARS = [
   { top: "91%", left: "6%", color: "#ffd43b", size: 18, rotate: 12 },
 ];
 
-const DEFAULT_TABS = ["All", "Images", "Videos", "News", "Maps", "Memories"];
+const DEFAULT_TABS = [ "Memories"];
 
 const DEFAULT_MEMORIES = [
   {
