@@ -22,7 +22,7 @@ const DEFAULT_MEMORIES = [
     caption: "Our favorite cozy cafe moment",
     bg: "linear-gradient(135deg, #f6d365 0%, #fda085 100%)",
     emoji: "☕✨",
-    src :"src/assets/1.jpeg"
+    src :"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/1.jpeg"
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ const DEFAULT_MEMORIES = [
     caption: "Making hearts together",
     bg: "linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%)",
     emoji: "🫶💛",
-    src:"src/assets/2.jpeg"
+    src:"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/2.jpeg"
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ const DEFAULT_MEMORIES = [
     caption: "Sunny afternoon laughs",
     bg: "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
     emoji: "🌿🌸",
-    src:"src/assets/3.jpeg"
+    src:"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/3.jpeg"
   },
   {
     id: 4,
@@ -46,7 +46,7 @@ const DEFAULT_MEMORIES = [
     caption: "Never letting go",
     bg: "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
     emoji: "🫂❤️",
-    src:"src/assets/4.jpeg"
+    src:"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/4.jpeg"
   },
   {
     id: 5,
@@ -54,7 +54,7 @@ const DEFAULT_MEMORIES = [
     caption: "Dressed up & smiling",
     bg: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
     emoji: "✨🎀",
-    src:"src/assets/5.jpeg"
+    src:"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/5.jpeg"
   },
   {
     id: 6,
@@ -62,7 +62,7 @@ const DEFAULT_MEMORIES = [
     caption: "Little details we share",
     bg: "linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%)",
     emoji: "💫🌙",
-    src:"src/assets/6.jpeg"
+    src:"https://pub-bae15c03aeb74ac593c4ce38d7668580.r2.dev/6.jpeg"
   },
 ];
 
