@@ -798,25 +798,7 @@ export default function MemoriesGallery({
         )}
       </div>
 
-      <button
-        type="button"
-        className="mg-next-arrow"
-        onClick={() => onNext && onNext()}
-        aria-label="Next screen"
-      >
-        <svg
-          width="46"
-          height="46"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#f7e36b"
-          strokeWidth="3.8"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <polyline points="9 5 16 12 9 19" />
-        </svg>
-      </button>
+     
 
       {selectedMemory && (
         <div
@@ -857,7 +839,13 @@ export default function MemoriesGallery({
               {selectedMemory.caption && (
                 <p className="mg-modal-caption">{selectedMemory.caption}</p>
               )}
-              
+              <button
+                type="button"
+                className="mg-modal-close"
+                onClick={() => setSelectedMemory(null)}
+              >
+                Close
+              </button>
             </div>
           </div>
         </div>
