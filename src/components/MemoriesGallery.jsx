@@ -857,13 +857,7 @@ export default function MemoriesGallery({
               {selectedMemory.caption && (
                 <p className="mg-modal-caption">{selectedMemory.caption}</p>
               )}
-              <button
-                type="button"
-                className="mg-modal-close"
-                onClick={() => setSelectedMemory(null)}
-              >
-                Close
-              </button>
+              
             </div>
           </div>
         </div>
